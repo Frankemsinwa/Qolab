@@ -33,20 +33,24 @@ export default function AboutPage({ onBack, onNavigateToContact }: AboutPageProp
 
   const values = [
     {
-      title: 'Craft',
-      description: 'Every pixel, every line of code is deliberate. We obsess over the details that most people never notice — because that\'s what separates good from exceptional.',
-    },
-    {
       title: 'Curiosity',
-      description: 'We stay students forever. The landscape moves fast, and we move with it — always exploring, always questioning, always pushing what\'s possible.',
+      description: 'We like asking questions, challenging assumptions and exploring different ways to approach a problem.',
     },
     {
-      title: 'Care',
-      description: 'We build relationships, not just products. Your goals become our goals, and we treat every project as if our own reputation depends on it — because it does.',
+      title: 'Thoughtful Creativity',
+      description: 'We believe creative decisions should have a reason behind them. The strongest ideas balance originality with relevance.',
     },
     {
-      title: 'Rigor',
-      description: 'Beautiful means nothing if it doesn\'t work. We engineer with precision, test with discipline, and ship with confidence.',
+      title: 'Collaboration',
+      description: 'Good work benefits from open conversations, shared understanding and the willingness to explore ideas together.',
+    },
+    {
+      title: 'Attention to Detail',
+      description: "The smallest interactions can shape someone's experience of a brand or product. We pay attention to how the pieces work together.",
+    },
+    {
+      title: 'Practical Thinking',
+      description: 'An idea becomes more valuable when people can use it. We consider how our work will function beyond the presentation.',
     },
   ];
 
@@ -75,23 +79,23 @@ export default function AboutPage({ onBack, onNavigateToContact }: AboutPageProp
       {/* Main Heading */}
       <div className="max-w-6xl mx-auto">
         <h1 className="about-reveal font-display font-normal tracking-tight text-5xl sm:text-7xl md:text-8xl text-white leading-[0.9] mb-16">
-          We are Qolab.
+          We like ideas that make people curious.
         </h1>
 
-        {/* Narrative — one practice, possibility to execution (PRD 7.2) */}
+        {/* Narrative — strategy, design and technology */}
         <div className="about-reveal grid grid-cols-1 md:grid-cols-2 gap-12 mb-24">
           <div>
-            <p className="font-sans text-lg sm:text-xl text-gray-400 leading-relaxed">
-              Qolab brings creative thinking, engineering, and business strategy together
-              as one practice. We take ideas from possibility to practical execution —
-              designing, building, and planning the work that moves a business forward.
+            <p className="font-sans text-lg sm:text-xl text-gray-300 leading-relaxed">
+              The kind that begin with a conversation and grow into something worth building.
+              At QOLAB, we work across strategy, design and technology to help businesses
+              explore those possibilities and bring them to life.
             </p>
           </div>
           <div>
-            <p className="font-sans text-lg sm:text-xl text-gray-400 leading-relaxed">
-              Founded in 2024, we are a Nigeria- and UK-based creative collective of strategists,
-              designers, and engineers. One team around your brand, from the first
-              question to launch — and to what comes next.
+            <p className="font-sans text-lg sm:text-xl text-gray-300 leading-relaxed">
+              We believe good creative work starts with understanding people — the people behind
+              the business, the people the business wants to reach, and the people who will use
+              what we create.
             </p>
           </div>
         </div>
@@ -113,33 +117,32 @@ export default function AboutPage({ onBack, onNavigateToContact }: AboutPageProp
 
         {/* Values */}
         <div className="mb-24">
-          <h2 className="about-reveal font-display font-normal tracking-tight text-3xl sm:text-4xl text-white mb-12">What we stand for.</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+          <h2 className="about-reveal font-display font-normal tracking-tight text-3xl sm:text-4xl text-white mb-12">What matters to us.</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {values.map((value, i) => (
               <div key={i} className="about-reveal lime-card bg-white/[0.03] rounded-[2rem] p-8 sm:p-10 border border-white/10">
                 <h3 className="font-display font-normal tracking-tight text-2xl text-white mb-4">{value.title}</h3>
-                <p className="font-sans text-gray-400 leading-relaxed">{value.description}</p>
+                <p className="font-sans text-gray-300 leading-relaxed">{value.description}</p>
               </div>
             ))}
           </div>
         </div>
 
-        {/* Q-puzzle collaboration (PRD 7.2/7.6) */}
+        {/* Our Approach */}
         <div className="about-reveal bg-white/[0.03] border border-white/10 rounded-[2.5rem] p-8 sm:p-12 md:p-16 grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-24">
           <div>
-            <p className="font-sans text-xs font-semibold tracking-[0.2em] uppercase text-[#6ee05a] mb-4">How we work together</p>
+            <p className="font-sans text-xs font-semibold tracking-[0.2em] uppercase text-[#6ee05a] mb-4">Our Approach</p>
             <h2 className="font-display font-normal tracking-tight text-3xl sm:text-4xl text-white leading-tight mb-6">
-              A team around your brand.
+              We want to understand what you’re building.
             </h2>
-            <p className="font-sans text-gray-400 leading-relaxed mb-4">
-              Our mark is a Q — a puzzle piece, a reminder that no great thing is built
-              from one piece. Different disciplines and perspectives make stronger work,
-              so collaboration isn't a slogan here: it's the structure.
+            <p className="font-sans text-gray-300 leading-relaxed mb-4">
+              Before we start designing, developing or planning, we want to understand the business
+              behind the brief. Who are you trying to reach? What do you want people to experience?
+              What would make this project successful?
             </p>
-            <p className="font-sans text-gray-400 leading-relaxed">
-              We do not assign you one person. We build you a team around your brand —
-              strategists, designers, engineers, and marketers, aligned on one point of
-              contact and one outcome.
+            <p className="font-sans text-gray-300 leading-relaxed">
+              Those conversations help us make better decisions throughout the work. We want the
+              finished result to feel considered, coherent and useful.
             </p>
           </div>
           <div className="flex items-center justify-center">
@@ -186,7 +189,7 @@ export default function AboutPage({ onBack, onNavigateToContact }: AboutPageProp
 
         {/* CTA */}
         <div className="about-reveal bg-[#0f0f11] border border-white/10 rounded-[2.5rem] p-8 sm:p-12 md:p-16 text-center">
-          <h2 className="font-display font-normal tracking-tight text-3xl sm:text-5xl text-white mb-6">So, what's the big idea?</h2>
+          <h2 className="font-display font-normal tracking-tight text-3xl sm:text-5xl text-white mb-6">Enough about us. What are you working on?</h2>
           <p className="font-sans text-white/80 max-w-lg mx-auto mb-8">
             Bring the question. Bring the ambition. Bring the unfinished idea. Let's see what it could become.
           </p>
@@ -194,7 +197,7 @@ export default function AboutPage({ onBack, onNavigateToContact }: AboutPageProp
             onClick={onNavigateToContact}
             className="inline-flex items-center gap-3 lime-grad font-display font-semibold py-4 px-10 rounded-full hover:opacity-90 transition-all hover:scale-105 active:scale-95 shadow-lg"
           >
-            <span>Let's Make It Exist.</span>
+            <span>Let's Talk</span>
             <ArrowUpRight size={18} />
           </button>
         </div>

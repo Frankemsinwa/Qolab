@@ -445,14 +445,14 @@ export default function ProjectGrid({ onSelectProject }: ProjectGridProps) {
           <div>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/15 bg-white/[0.04] text-[11px] font-mono tracking-[0.2em] uppercase text-[#6ee05a] mb-4">
               <span className="w-1.5 h-1.5 rounded-full bg-[#6ee05a] animate-pulse" />
-              <span>Architectural Showcase // 01–03</span>
+              <span>Selected Work // 01–03</span>
             </div>
             <h2 className="font-display font-normal text-4xl sm:text-6xl md:text-7xl text-white tracking-tight leading-[0.98]">
-              Selected <span className="text-[#6ee05a]">Engagements.</span>
+              See what happens when <span className="text-[#6ee05a]">ideas take shape.</span>
             </h2>
           </div>
-          <p className="text-gray-400 text-sm sm:text-base font-sans max-w-md leading-relaxed">
-            Curated through a De Stijl architectural grid — where each discipline, visual asset, and digital interface intersects with intent.
+          <p className="text-gray-300 text-sm sm:text-base font-sans max-w-md leading-relaxed">
+            Every project starts with a challenge, an ambition or an opportunity to do something better. Explore how we've approached different briefs, the thinking behind the work and the experiences we've created.
           </p>
         </div>
       </div>

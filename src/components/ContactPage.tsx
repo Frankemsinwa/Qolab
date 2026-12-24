@@ -45,10 +45,43 @@ const initialForm: FormState = {
 };
 
 const NEEDS = [
-  'Brand identity and design',
-  'Website design and development',
-  'Marketing strategy and content',
-  'Full brand build — all of the above',
+  'Brand Identity & Design',
+  'Websites & Applications',
+  'AI & Automation',
+  'Growth & Strategy',
+  'A combination of services',
+  "I'm still figuring it out",
+];
+
+const FAQS = [
+  {
+    q: "I have an idea, but I haven't figured out all the details. Can I still contact you?",
+    a: "Absolutely. You can tell us what you have in mind, even if you're still exploring the possibilities. We can discuss what you're trying to achieve and what might be needed to move forward.",
+  },
+  {
+    q: 'Can QOLAB help with more than one service?',
+    a: 'Yes. Many projects involve connected needs, such as brand identity and website development, or strategy and digital implementation. We can discuss the different elements of your project and help establish a suitable scope.',
+  },
+  {
+    q: 'How much does a project cost?',
+    a: 'Project costs depend on the requirements, complexity and scope of the work. Once we understand what you need, we can discuss the appropriate approach and provide a proposal.',
+  },
+  {
+    q: 'How long does a project take?',
+    a: "Timelines vary depending on the project. We'll discuss the requirements and establish a realistic schedule before work begins.",
+  },
+  {
+    q: 'Do you work with businesses outside Nigeria and the UK?',
+    a: 'Yes. QOLAB welcomes enquiries from businesses around the world.',
+  },
+  {
+    q: 'What happens after I get in touch?',
+    a: "We'll review your enquiry and discuss your project, goals and requirements. From there, we can establish the next steps and determine whether QOLAB is the right fit.",
+  },
+  {
+    q: 'Can you improve an existing brand, website or digital product?',
+    a: "Yes. You don't always need to start from scratch. We can review what you already have and explore opportunities to improve or develop it further.",
+  },
 ];
 
 const BUDGETS = [
@@ -248,10 +281,10 @@ export default function ContactPage({ onBack }: ContactPageProps) {
       <div className="max-w-6xl mx-auto">
         {/* Page intro (E1) */}
         <h1 className="contact-reveal font-display font-normal tracking-tight text-5xl sm:text-7xl md:text-8xl text-white leading-[0.9] mb-8">
-          So, What's the Big Idea?
+          So, what’s the big idea?
         </h1>
-        <p className="contact-reveal font-sans text-lg sm:text-xl text-gray-400 max-w-2xl mb-16 leading-relaxed">
-          Bring the question. Bring the ambition. Bring the unfinished idea. Let's see what it could become.
+        <p className="contact-reveal font-sans text-lg sm:text-xl text-gray-300 max-w-2xl mb-16 leading-relaxed">
+          Bring the question. Bring the ambition. Bring the unfinished idea. Tell us what you have in mind, what you’re hoping to achieve and where you could use some help — you don’t need to have everything figured out.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-[300px_1fr] gap-12 lg:gap-16 items-start">
@@ -265,15 +298,15 @@ export default function ContactPage({ onBack }: ContactPageProps) {
             </div>
             <div className="bg-white/[0.03] rounded-2xl p-6 border border-white/10">
               <span className="font-mono text-xs text-[#6ee05a] font-bold uppercase tracking-widest mb-2 block">Location</span>
-              <p className="font-sans text-lg text-white">Nigeria &amp; UK</p>
-              <p className="font-sans text-sm text-gray-400 mt-1">Working globally</p>
+              <p className="font-sans text-lg text-white">Nigeria &amp; United Kingdom</p>
+              <p className="font-sans text-sm text-gray-400 mt-1">Working with clients around the world.</p>
             </div>
             <div className="bg-white/[0.03] rounded-2xl p-6 border border-white/10">
               <span className="font-mono text-xs text-[#6ee05a] font-bold uppercase tracking-widest mb-2 block">Follow Us</span>
               <div className="flex gap-4 mt-2">
                 <a href="#" className="font-sans text-white hover:text-[#6ee05a] transition-colors">Instagram</a>
                 <a href="#" className="font-sans text-white hover:text-[#6ee05a] transition-colors">LinkedIn</a>
-                <a href="#" className="font-sans text-white hover:text-[#6ee05a] transition-colors">Twitter</a>
+                <a href="#" className="font-sans text-white hover:text-[#6ee05a] transition-colors">X</a>
               </div>
             </div>
             <div className="bg-white/[0.04] rounded-2xl p-6 border border-white/10">
@@ -407,7 +440,7 @@ export default function ContactPage({ onBack }: ContactPageProps) {
                     type="submit"
                     className="flex items-center justify-center gap-3 lime-grad font-display font-semibold py-4 px-8 rounded-full transition-all hover:opacity-90 hover:scale-105 active:scale-95 shadow-md mt-6"
                   >
-                    <span>Let's Make It Exist.</span>
+                    <span>Send Your Enquiry</span>
                     <ArrowUpRight size={18} />
                   </button>
                 </form>
@@ -435,6 +468,21 @@ export default function ContactPage({ onBack }: ContactPageProps) {
                 </button>
               </div>
             )}
+          </div>
+        </div>
+        {/* Frequently Asked Questions */}
+        <div className="contact-reveal mt-24 pt-16 border-t border-white/10">
+          <p className="font-mono text-xs text-[#6ee05a] font-bold uppercase tracking-widest mb-3">FAQ</p>
+          <h2 className="font-display font-normal tracking-tight text-3xl sm:text-4xl text-white mb-10">
+            A Few Things You Might Be Wondering
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {FAQS.map((item) => (
+              <div key={item.q} className="bg-white/[0.03] border border-white/10 rounded-2xl p-6 sm:p-7">
+                <h3 className="font-display font-medium text-lg text-white mb-3 leading-snug">{item.q}</h3>
+                <p className="font-sans text-sm text-gray-300 leading-relaxed">{item.a}</p>
+              </div>
+            ))}
           </div>
         </div>
       </div>

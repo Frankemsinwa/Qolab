@@ -615,7 +615,7 @@ export default function LandingHero({ onSelectProject, onViewAllProjects, onSele
             <p
               className="hero-subtext text-[#484c48] font-grotesk font-normal text-[16px] sm:text-[18px] md:text-[20px] lg:text-[21px] leading-[1.55] max-w-2xl mx-auto mt-6 sm:mt-8"
             >
-              We build strategies, create websites, find AI solutions, and develop your ideas into digital products people love.
+              At QOLAB, we bring strategy, creativity and technology together to turn ambitious ideas into brands, websites, applications and digital experiences that work beautifully in the real world.
             </p>
 
             {/* Tactile Modern CTA Button */}
@@ -623,11 +623,11 @@ export default function LandingHero({ onSelectProject, onViewAllProjects, onSele
               <button
                 onClick={() => onNavigate?.('contact')}
                 data-cursor="magnetic"
-                data-cursor-text="Let’s Talk"
+                data-cursor-text="Start a Project"
                 className="group relative inline-flex items-center gap-4 sm:gap-5 rounded-full bg-[#193220] hover:bg-[#20402a] transition-all duration-300 pl-7 sm:pl-8 pr-3 sm:pr-3.5 py-3 sm:py-3.5 border border-[#2d5f3e]/40 shadow-[0_12px_36px_rgba(25,50,32,0.22)] hover:shadow-[0_16px_44px_rgba(25,50,32,0.32)] hover:scale-[1.02] active:scale-[0.98]"
               >
                 <span className="font-grotesk text-[16px] sm:text-[17px] md:text-[18px] font-medium tracking-tight text-white whitespace-nowrap">
-                  Let’s Make it Exist
+                  Start a Project
                 </span>
                 <span
                   className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#2d5f3e] text-white flex items-center justify-center transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 shrink-0 shadow-[0_0_12px_rgba(45,95,62,0.4)]"
@@ -706,24 +706,27 @@ export default function LandingHero({ onSelectProject, onViewAllProjects, onSele
             ref={s2TextRef}
             className="s2-inner font-sans text-xl sm:text-2xl md:text-3xl lg:text-[2.1rem] leading-[1.45] text-white font-normal tracking-tight"
           >
-            <WordRoll text="Most agencies hand you pretty mockups and leave you to figure out the rest." />{' '}
+            <WordRoll text="You have a vision for your business. We help you turn it into something people can experience." />{' '}
             <ChipDiamond />{' '}
-            <WordRoll text="We take your vision from a rough spark all the way to a finished product people can touch, use, and love." />{' '}
+            <WordRoll text="We bring strategy, design and technology into the same conversation, so every element has a purpose." />{' '}
             <ChipClover />{' '}
-            <WordRoll text="No endless handoffs. No technical guesswork. Just thoughtful design, dependable development, and a dedicated team invested in your growth." />{' '}
+            <WordRoll text="Thoughtful ideas. Beautiful execution. Built for real people." />{' '}
             <ChipAsterisk />
           </p>
         </div>
         {/* Who we build for — Sharp Gradient Architectural Cards */}
         <div className="relative max-w-7xl mx-auto mt-20 md:mt-28">
-          <p className="s2-inner text-xs font-semibold tracking-[0.2em] uppercase text-gray-500 mb-6 font-display">Who We Build For</p>
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+            <p className="s2-inner text-xs font-semibold tracking-[0.2em] uppercase text-gray-400 font-display">Who We Build For</p>
+            <p className="s2-inner text-xs sm:text-sm text-gray-400 font-sans">Different ambitions. The same commitment to getting it right.</p>
+          </div>
           <div className="audience-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
             {[
               {
                 num: '01',
                 tag: 'Launch',
                 title: 'Founders & Startups',
-                desc: 'Launch faster with confidence. Turn a rough napkin sketch into an investor-ready product that looks and feels like an industry leader.',
+                desc: "You've been carrying an idea around for a while. Now you're ready to see what it could become. We help you move from concept to launch with confidence.",
                 gradient: 'linear-gradient(125deg, #3ee467 0%, #8ced55 52%, #cbf34b 100%)',
                 glow: 'rgba(110, 224, 90, 0.25)',
                 dot: '#135325',
@@ -732,7 +735,7 @@ export default function LandingHero({ onSelectProject, onViewAllProjects, onSele
                 num: '02',
                 tag: 'Scale',
                 title: 'Growing Businesses',
-                desc: 'Modernize and stand out. Upgrade outdated websites and platforms into high-converting digital storefronts that attract modern customers.',
+                desc: "Your business has come a long way. We help you strengthen what you've built and introduce digital solutions that support your next stage of growth.",
                 gradient: 'linear-gradient(125deg, #1fd198 0%, #6ce8bd 54%, #b3f7d8 100%)',
                 glow: 'rgba(65, 222, 175, 0.22)',
                 dot: '#0b4a36',
@@ -741,7 +744,7 @@ export default function LandingHero({ onSelectProject, onViewAllProjects, onSele
                 num: '03',
                 tag: 'Story',
                 title: 'Marketing & Brand Teams',
-                desc: 'Bold visual storytelling. Full brand identity, bespoke web design, and interactive campaigns that capture genuine attention.',
+                desc: 'You have a message to communicate and an audience you want to reach. We bring your ideas to life through distinctive design and engaging campaigns.',
                 gradient: 'linear-gradient(125deg, #ebe9e0 0%, #e4f0ab 55%, #c7ef64 100%)',
                 glow: 'rgba(218, 240, 130, 0.2)',
                 dot: '#2c3c0e',
@@ -750,7 +753,7 @@ export default function LandingHero({ onSelectProject, onViewAllProjects, onSele
                 num: '04',
                 tag: 'Systems',
                 title: 'Product & Tech Teams',
-                desc: 'Frictionless tools that scale. Clean software architectures and automated workflows designed to save your team hours every week.',
+                desc: 'As demands increase, even small inefficiencies can slow your team down. We build digital tools, improve platforms and automate repetitive processes.',
                 gradient: 'linear-gradient(125deg, #c6dfe2 0%, #86dad0 54%, #4bc7a9 100%)',
                 glow: 'rgba(105, 210, 195, 0.22)',
                 dot: '#0f3d38',
@@ -969,31 +972,30 @@ export default function LandingHero({ onSelectProject, onViewAllProjects, onSele
         <div className="s8-content relative z-10 max-w-6xl mx-auto">
           <p className="text-xs font-semibold tracking-[0.2em] uppercase text-[#090d0b]/70 mb-8 font-display">Ready to start?</p>
           <h2 className="font-display font-normal text-[3.4rem] sm:text-[5.5rem] lg:text-[8rem] leading-[0.9] tracking-tight text-[#090d0b]">
-            The Future Is
+            So, What’s
             <br />
-            Not a <ChipEye color="#090d0b" />{' '}
-            <span className="italic text-[#193220]">Spectator</span>
-            <br className="hidden sm:block" /> Sport.
+            the <ChipEye color="#090d0b" />{' '}
+            <span className="italic text-[#193220]">Big Idea?</span>
           </h2>
           <div className="mt-12 flex flex-col sm:flex-row sm:items-center gap-6">
             <p className="text-[#090d0b]/85 text-base sm:text-lg font-sans font-medium leading-relaxed max-w-xl">
-              Great things start with a simple conversation. Tell us what you want to build, and let’s turn that spark into a product that thrives in the real world.
+              Maybe you’ve got it all mapped out. Maybe you’ve got a notebook full of sketches and absolutely no idea where to begin. Either way, we’d love to hear about it. Tell us what you’re imagining. Let’s explore what we can build together.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row gap-4 mt-10">
             <button
               onClick={() => onNavigate?.('contact')}
               data-cursor="magnetic"
-              data-cursor-text="Start now"
+              data-cursor-text="Let's Talk"
               className="bg-[#090d0b] hover:bg-[#193220] text-white font-semibold py-4 px-10 rounded-full text-base transition-all duration-300 shadow-[0_14px_34px_rgba(9,13,11,0.22)] hover:scale-[1.02] font-display"
             >
-              Start Something With Qolab.
+              Let’s Talk
             </button>
             <button
               onClick={onViewAllProjects}
               className="border border-[#090d0b]/30 hover:border-[#090d0b] text-[#090d0b] font-semibold py-4 px-10 rounded-full text-base transition-colors duration-300 hover:bg-[#090d0b]/10 font-display"
             >
-              View Our Work
+              Explore Our Work
             </button>
           </div>
         </div>
@@ -1073,10 +1075,10 @@ export default function LandingHero({ onSelectProject, onViewAllProjects, onSele
           <div className="footer-col">
             <h5 className="text-white text-xs font-mono uppercase tracking-widest mb-5 font-display">Services</h5>
             <ul className="flex flex-col gap-2.5 text-sm font-display">
-              <li><a href="#" className="hover:text-white transition-colors">Brand Identity & Design</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Web & App Development</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">AI Solutions & Automation</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Growth & Strategy</a></li>
+              <li><a href="#" className="hover:text-white transition-colors">Brand Identity &amp; Design</a></li>
+              <li><a href="#" className="hover:text-white transition-colors">Websites &amp; Applications</a></li>
+              <li><a href="#" className="hover:text-white transition-colors">AI &amp; Automation</a></li>
+              <li><a href="#" className="hover:text-white transition-colors">Growth &amp; Strategy</a></li>
             </ul>
           </div>
           <div className="footer-col">

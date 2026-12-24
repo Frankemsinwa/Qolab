@@ -9,14 +9,14 @@ gsap.registerPlugin(ScrollTrigger);
 export const STEPS = [
   {
     num: '01',
-    title: 'Understand the Problem',
-    phase: 'Discovery & Immersion',
-    short: 'Discovery',
-    lead: "We dig deep into your business, listen to your users, and uncover what's truly holding things back before writing a single line of code or pushing a pixel.",
+    title: 'Understand',
+    phase: 'Discovery & Alignment',
+    short: 'Understand',
+    lead: 'We get to know your business, your goals and the people you want to reach. We explore the challenge, ask the right questions and establish what success should look like.',
     deliverables: [
-      'Stakeholder & user interviews to uncover real friction',
-      'Market landscape & competitor opportunity audit',
-      'Clear problem definition and verifiable success metrics',
+      'Deep-dive into your business goals and audience needs',
+      'Challenge exploration and right-question discovery',
+      'Clear definition of what success looks like',
     ],
     time: 'Phase 01',
     gradient: 'linear-gradient(135deg, rgba(84, 232, 108, 0.58) 0%, rgba(164, 240, 82, 0.56) 52%, rgba(215, 246, 94, 0.54) 100%)',
@@ -24,14 +24,14 @@ export const STEPS = [
   },
   {
     num: '02',
-    title: 'Define the Blueprint',
-    phase: 'Strategy & Architecture',
-    short: 'Blueprint',
-    lead: 'We map out a clear roadmap, technical architecture, and creative direction so every subsequent decision has a defined purpose.',
+    title: 'Plan',
+    phase: 'Direction & Scope',
+    short: 'Plan',
+    lead: 'We define the direction, agree on priorities and develop a clear scope for the work.',
     deliverables: [
-      'Product roadmap with milestone-based scopes and timelines',
-      'Scalable technical architecture and modern tech stack selection',
-      'Visual moodboards, user flows, and core design principles',
+      'Strategic and creative direction alignment',
+      'Agreed priorities and milestone roadmap',
+      'Clear, actionable scope for the engagement',
     ],
     time: 'Phase 02',
     gradient: 'linear-gradient(135deg, rgba(44, 212, 158, 0.54) 0%, rgba(118, 235, 192, 0.54) 52%, rgba(190, 248, 220, 0.56) 100%)',
@@ -39,14 +39,14 @@ export const STEPS = [
   },
   {
     num: '03',
-    title: 'Bring It to Life',
-    phase: 'Design & Development',
-    short: 'Build',
-    lead: 'We turn the strategy into functional reality through rapid design iterations and clean, robust full-stack engineering.',
+    title: 'Create',
+    phase: 'Design & Execution',
+    short: 'Create',
+    lead: 'We bring the agreed solution to life, combining creative thinking with practical execution. We share progress, gather feedback and refine the details.',
     deliverables: [
-      'High-fidelity UI/UX design with responsive component systems',
-      'Modular, production-ready code built for speed and security',
-      'Weekly working demos and sprint reviews with your team',
+      'Creative thinking paired with practical execution',
+      'Regular progress demos and collaborative feedback',
+      'Careful refinement of every visual and functional detail',
     ],
     time: 'Phase 03',
     gradient: 'linear-gradient(135deg, rgba(235, 239, 206, 0.68) 0%, rgba(223, 242, 148, 0.62) 52%, rgba(192, 238, 92, 0.58) 100%)',
@@ -54,31 +54,16 @@ export const STEPS = [
   },
   {
     num: '04',
-    title: 'Test, Polish & Perfect',
-    phase: 'Quality Assurance & Tuning',
-    short: 'Polish',
-    lead: 'We put the product through real-world paces, smoothing out friction, boosting speed, and polishing every micro-interaction.',
+    title: 'Deliver',
+    phase: 'Review & Handover',
+    short: 'Deliver',
+    lead: 'We review the finished work, prepare it for launch or handover and make sure the agreed deliverables are ready for use.',
     deliverables: [
-      'Cross-browser, multi-device, and accessibility stress testing',
-      'Performance optimization, fast load speeds, and SEO readiness',
-      'Micro-animations and interaction refinement for a premium tactile feel',
+      'Thorough review of the finished work',
+      'Launch preparation and smooth handover',
+      'Agreed deliverables verified and ready for use',
     ],
     time: 'Phase 04',
-    gradient: 'linear-gradient(135deg, rgba(186, 236, 224, 0.62) 0%, rgba(128, 228, 196, 0.56) 52%, rgba(76, 214, 154, 0.54) 100%)',
-    glow: 'rgba(95, 218, 178, 0.22)',
-  },
-  {
-    num: '05',
-    title: 'Launch & Scale Forward',
-    phase: 'Deployment & Growth',
-    short: 'Launch',
-    lead: 'We guide you through a seamless public launch, hand over complete documentation, and help you scale as user demand grows.',
-    deliverables: [
-      'Zero-downtime deployment to secure production infrastructure',
-      'Complete asset handoff, design system guides, and team training',
-      'Post-launch performance review and roadmap for future iterations',
-    ],
-    time: 'Phase 05',
     gradient: 'linear-gradient(135deg, rgba(204, 238, 86, 0.60) 0%, rgba(140, 230, 80, 0.56) 52%, rgba(226, 248, 92, 0.58) 100%)',
     glow: 'rgba(170, 235, 78, 0.24)',
   },
@@ -212,7 +197,7 @@ export default function ApproachSection() {
         </h2>
 
         <p className="text-black/70 max-w-xl mx-auto font-sans text-sm sm:text-base md:text-lg leading-relaxed">
-          Scroll down and follow the trail from initial discovery to launch day.
+          A clear process. From first conversation to final delivery.
         </p>
       </div>
 

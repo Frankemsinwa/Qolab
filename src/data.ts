@@ -153,25 +153,25 @@ export const servicesData: Service[] = [
     num: '01', 
     title: 'Brand Identity & Design', 
     shortTitle: 'Brand Identity', 
-    description: 'We help you build a brand people can recognise and connect with, from your logo and visual identity to other brand materials.', 
+    description: 'We create distinctive brand identities that reflect who you are, connect with your audience and give your business a consistent presence wherever people encounter it.', 
     image: brandIdentityImg, 
     accent: '#3a863f' 
   },
   { 
     id: 'web-app-development', 
     num: '02', 
-    title: 'Web & App Development', 
+    title: 'Websites & Applications', 
     shortTitle: 'Web & Apps', 
-    description: 'We build fast, modern websites and apps that look great, work smoothly on every device, and turn visitors into paying customers.', 
+    description: 'We design and develop websites and applications that combine visual appeal, intuitive navigation and reliable functionality.', 
     image: proj1, 
     accent: '#3a863f' 
   },
   { 
     id: 'ai-solutions-automation', 
     num: '03', 
-    title: 'AI Solutions & Automation', 
+    title: 'AI & Automation', 
     shortTitle: 'AI & Automation', 
-    description: 'We set up smart AI tools and automate your repetitive daily tasks, saving your team hours and helping your business run smoother.', 
+    description: 'We build practical AI solutions and automated workflows that help your business operate more efficiently.', 
     image: aiImg, 
     accent: '#3a863f' 
   },
@@ -180,7 +180,7 @@ export const servicesData: Service[] = [
     num: '04', 
     title: 'Growth & Strategy', 
     shortTitle: 'Growth & Strategy', 
-    description: 'We help you find your ideal audience, sharpen your message, and build clear marketing plans that bring in real, steady growth.', 
+    description: 'We help you understand your audience, strengthen your positioning, identify opportunities and develop marketing strategies with purpose.', 
     image: growthStrategyImg, 
     accent: '#3a863f' 
   },

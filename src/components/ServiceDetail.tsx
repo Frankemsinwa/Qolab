@@ -14,66 +14,80 @@ interface ServiceDetailProps {
 const getRelatedServices = (currentId: string): { title: string; desc: string }[] =>
   servicesData.filter((s) => s.id !== currentId).slice(0, 4).map((s) => ({ title: s.title, desc: s.description }));
 
-const SERVICE_CONTENT: Record<string, { overview: string[]; process: { phase: string; desc: string }[] }> = {
+const SERVICE_CONTENT: Record<string, { overview: string[]; process: { phase: string; desc: string }[]; ctaHeading: string; ctaSub: string; ctaLabel: string }> = {
   'brand-identity-design': {
     overview: [
-      'Brand strategy and positioning that clarifies who you are and who you serve',
-      'Visual identity — logo, colour, typography, and art direction',
-      'Brand guidelines and a digital asset kit your team can actually use',
-      'Naming and messaging support where the brand needs words',
-      'Application across web, social, and print touchpoints',
-      'Design reviews that keep the system consistent as you grow',
+      'Brand Strategy & Positioning — exploring your business, audience, competitors and ambitions to establish a clear foundation',
+      'Visual Identity — logos, colour palettes, typography and art direction that make your business recognisable',
+      'Brand Guidelines — practical guidelines that help you maintain consistency across communications and materials',
+      'Naming & Messaging — developing the words that introduce your business, explain your offer and express your personality',
+      'Brand Applications — applying your identity across digital platforms, social media, presentations, packaging and print',
+      'Design Reviews — reviewing how your identity is applied to maintain a consistent visual experience as you grow',
     ],
     process: [
-      { phase: 'Position', desc: 'We define where your brand sits, who it speaks to, and what it stands for.' },
-      { phase: 'Design', desc: 'Identity, guidelines, and assets come together into one coherent system.' },
-      { phase: 'Rollout', desc: 'We apply the identity across your touchpoints and equip your team to keep it consistent.' },
+      { phase: 'Discover', desc: 'We begin by understanding your business, audience, ambitions and the impression you want to create.' },
+      { phase: 'Define & Design', desc: 'We establish the creative direction, explore visual concepts and develop the identity into a cohesive brand system.' },
+      { phase: 'Refine & Deliver', desc: 'We refine the agreed designs and prepare the final assets and guidelines for use across your chosen touchpoints.' },
     ],
+    ctaHeading: 'Ready to give your business a distinctive identity?',
+    ctaSub: 'Tell us what you’re building and how you’d like people to experience your brand.',
+    ctaLabel: "Let's Build Your Brand",
   },
   'web-app-development': {
     overview: [
-      'Business websites and e-commerce storefronts built to convert, not just to look good',
-      'Web and mobile applications shaped around how your business actually works',
-      'Custom software and product discovery: scope, architecture, and roadmap',
-      'Responsive design with performance, accessibility, and SEO foundations built in',
-      'Integrations with the tools and services you already use',
-      'Testing, launch support, and a path for future releases',
+      'Discovery & Requirements — exploring objectives, audience and technical requirements to define what the product needs to achieve',
+      'User Experience Design — planning structure, navigation and interactions that help users find what they need',
+      'User Interface Design — visual interfaces that reflect your brand and make the digital experience clear and engaging',
+      'Development — building the agreed website or application, connecting design with everyday functionality',
+      'Integrations — connecting relevant tools, platforms and third-party services to support your operations',
+      'Testing & Launch — reviewing functionality, usability and performance across agreed devices for release',
     ],
     process: [
-      { phase: 'Plan', desc: 'We map pages, content, scope, and goals — from site architecture to product roadmap — before design begins.' },
-      { phase: 'Design & Build', desc: 'Interface and engineering move together in short cycles, with working demos and previews at every step.' },
-      { phase: 'Launch & Evolve', desc: 'Testing, performance tuning, and handover — then post-launch iterations driven by real usage.' },
+      { phase: 'Discover & Plan', desc: 'We understand your business goals, user needs and technical requirements.' },
+      { phase: 'Design', desc: 'We develop the user journeys, page structures and visual interfaces.' },
+      { phase: 'Build', desc: 'We turn the approved designs into a working product and integrate the required functionality.' },
+      { phase: 'Test & Launch', desc: 'We review the experience, address issues and prepare the final product for launch.' },
     ],
+    ctaHeading: 'Have a website or app in mind?',
+    ctaSub: 'Tell us what you want to create, what you want it to do and who it’s for.',
+    ctaLabel: 'Start Your Digital Project',
   },
   'ai-solutions-automation': {
     overview: [
-      'An opportunity audit: where AI and automation actually pay off',
-      'AI-enabled features embedded into your product or workflow',
-      'Intelligent workflows that reduce manual, repetitive work',
-      'Assistants, search, and content tools built on modern AI',
-      'Data plumbing and integrations that make AI useful in practice',
-      'Guardrails, testing, and monitoring so it stays reliable',
+      'Workflow Analysis — reviewing how your business operates and identifying processes that could be simplified',
+      'Automation Strategy — prioritising opportunities and developing a practical plan for improving your workflows',
+      'AI Integration — exploring and implementing appropriate AI tools to support agreed business activities',
+      'Systems Integration — connecting relevant platforms and tools so information moves efficiently between systems',
+      'Custom Automation — developing automated workflows tailored to your processes and requirements',
+      'Testing & Optimisation — testing agreed solutions, reviewing performance and refining where necessary',
     ],
     process: [
-      { phase: 'Audit', desc: 'We find the workflows and features where AI creates real leverage.' },
-      { phase: 'Prototype', desc: 'A working proof-of-value is built, tested, and refined with your team.' },
-      { phase: 'Operate', desc: 'Monitoring, tuning, and guardrails keep the system reliable in production.' },
+      { phase: 'Understand', desc: 'We explore your existing processes and identify where time, effort or resources are being lost.' },
+      { phase: 'Plan', desc: 'We recommend appropriate solutions and map out how the improved workflow should function.' },
+      { phase: 'Build & Integrate', desc: 'We implement the agreed tools, automations and connections.' },
+      { phase: 'Test & Refine', desc: 'We check that the workflows operate as intended and make necessary improvements.' },
     ],
+    ctaHeading: 'Tell us what’s slowing you down.',
+    ctaSub: 'From repetitive admin to disconnected systems, let’s explore how technology could make your working day easier.',
+    ctaLabel: 'Explore AI & Automation',
   },
   'growth-strategy': {
     overview: [
-      'Business analysis: where you are, what is working, what is not',
-      'Brand positioning and messaging that sharpen your market fit',
-      'Marketing strategy and channel planning around real goals',
-      'Campaign concepting and execution across your chosen channels',
-      'Opportunity identification and growth planning with clear priorities',
-      'Measurement setup and reviews so you know what is working',
+      'Business & Market Analysis — examining your position, audience, market and existing activities to see what is working',
+      'Brand Positioning & Messaging — clarifying your value proposition, audience and the messages that communicate your offer',
+      'Marketing Strategy — developing marketing plans that align audience, channels, activities and resources with your goals',
+      'Campaign Development & Execution — creating and implementing campaigns designed around specific goals and audience needs',
+      'Growth Opportunities — identifying opportunities to strengthen your business and improve customer engagement',
+      'Performance Measurement — establishing relevant measures, reviewing results and informing future decisions',
     ],
     process: [
-      { phase: 'Analyse', desc: 'A clear read of your business, market, and current bottlenecks.' },
-      { phase: 'Position & Plan', desc: 'Sharpen the message, choose channels, and set priorities around real goals.' },
-      { phase: 'Grow', desc: 'Launch campaigns, measure performance, and move budget to what is actually performing.' },
+      { phase: 'Analyse', desc: 'We examine your business, audience, market and current performance to understand the opportunities and challenges.' },
+      { phase: 'Position & Plan', desc: 'We clarify your priorities, strengthen your messaging and develop a practical strategy around your goals.' },
+      { phase: 'Execute & Review', desc: 'We implement agreed activities, monitor progress and use the results to guide improvements.' },
     ],
+    ctaHeading: 'Ready to explore your next move?',
+    ctaSub: 'Tell us where your business is today and what you’d like to achieve.',
+    ctaLabel: "Let's Talk Strategy",
   },
 };
 
@@ -91,6 +105,9 @@ const GENERIC_CONTENT = {
     { phase: 'Creation', desc: 'Iterative design and engineering sprints with continuous feedback loops.' },
     { phase: 'Delivery', desc: 'Launch, measure, optimise — we stay engaged to ensure sustained results.' },
   ],
+  ctaHeading: 'So, what’s the big idea?',
+  ctaSub: 'Tell us what you’re imagining. Let’s explore what we can build together.',
+  ctaLabel: "Let's Talk",
 };
 
 export default function ServiceDetail({ service, onBack, onNavigateToContact }: ServiceDetailProps) {
@@ -193,7 +210,7 @@ export default function ServiceDetail({ service, onBack, onNavigateToContact }: 
           <h2 className="font-display font-normal tracking-tight text-3xl sm:text-4xl text-white leading-tight mb-16">
             How we deliver results
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className={`grid grid-cols-1 ${content.process.length === 4 ? 'md:grid-cols-2 lg:grid-cols-4' : 'md:grid-cols-3'} gap-8`}>
             {content.process.map((step, i) => (
               <div key={i} className="lime-card bg-white/[0.03] rounded-[2rem] p-8 border border-white/10">
                 <span className="font-mono text-xs font-bold" style={{ color: '#6ee05a' }}>Phase {String(i + 1).padStart(2, '0')}</span>
@@ -231,14 +248,17 @@ export default function ServiceDetail({ service, onBack, onNavigateToContact }: 
         <div className="max-w-4xl mx-auto text-center">
           <p className="text-xs font-semibold tracking-[0.2em] uppercase mb-6 font-sans" style={{ color: '#6ee05a' }}>Ready to start?</p>
           <h2 className="font-display font-normal tracking-tight text-4xl sm:text-5xl md:text-6xl text-white leading-tight">
-            The Future Is Not a<br />Spectator Sport.
+            {content.ctaHeading}
           </h2>
-          <div className="flex flex-col sm:flex-row justify-center gap-4 mt-12">
+          <p className="font-sans text-gray-300 text-base sm:text-lg max-w-xl mx-auto mt-6 leading-relaxed">
+            {content.ctaSub}
+          </p>
+          <div className="flex flex-col sm:flex-row justify-center gap-4 mt-10">
             <button
               onClick={onNavigateToContact}
               className="bg-[#3a863f] hover:bg-[#2f6d33] text-white font-semibold py-4 px-10 rounded-full text-base transition-all duration-300 hover:scale-105 active:scale-95 shadow-lg font-sans"
             >
-              Let's Make It Exist.
+              {content.ctaLabel}
             </button>
             <button
               onClick={onBack}

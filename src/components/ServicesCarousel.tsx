@@ -68,7 +68,10 @@ export default function ServicesCarousel({ onSelectService }: ServicesCarouselPr
         <div className="absolute top-0 left-0 right-0 z-20 px-6 md:px-12 lg:px-16 pt-10">
           <div className="max-w-7xl mx-auto flex items-end justify-between">
             <div>
-              <p className="text-xs font-semibold tracking-[0.2em] uppercase text-[#3a863f] mb-3 font-display">What We Do</p>
+              <p className="text-xs font-semibold tracking-[0.2em] uppercase text-[#3a863f] mb-2 font-display">What We Do</p>
+              <h2 className="font-display text-xl sm:text-2xl md:text-3xl text-white font-normal tracking-tight">
+                Good ideas deserve great execution.
+              </h2>
             </div>
             <div className="hidden md:flex items-center gap-3">
               <span className="text-white/40 text-sm font-sans font-mono">{String(activeIndex + 1).padStart(2, '0')}</span>
@@ -156,7 +159,7 @@ export default function ServicesCarousel({ onSelectService }: ServicesCarouselPr
                     >
                       {service.shortTitle}
                     </h3>
-                    <p className="text-white/40 text-sm mt-2 font-sans leading-relaxed line-clamp-3 group-hover:text-white/60 transition-colors duration-300">
+                    <p className="text-white/75 text-sm mt-2 font-sans leading-relaxed group-hover:text-white/95 transition-colors duration-300">
                       {service.description}
                     </p>
                   </div>

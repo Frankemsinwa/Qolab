@@ -55,10 +55,10 @@ export default function ProjectShowcase({ onSelectProject, onBack }: ProjectShow
           // Selected Portfolio
         </span>
         <h1 className="font-display text-5xl sm:text-7xl md:text-[5.5rem] tracking-tight leading-[0.95] text-white">
-          Selected <span className="font-light text-white/50">Works</span>
+          Selected <span className="font-light text-white/50">Work</span>
         </h1>
-        <p className="font-sans text-lg text-gray-400 mt-4 max-w-xl">
-          Proof that ideas have a way of becoming real.
+        <p className="font-sans text-lg text-gray-300 mt-4 max-w-2xl leading-relaxed">
+          Good work has a story behind it. Explore how we approach each brief with curiosity, creativity and a clear understanding of what the finished work needs to accomplish.
         </p>
       </div>
 

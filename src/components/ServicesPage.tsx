@@ -53,11 +53,10 @@ export default function ServicesPage({ onBack, onNavigateToContact, onSelectServ
       {/* Main Content */}
       <div className="max-w-6xl mx-auto">
         <h1 className="service-reveal font-display font-normal tracking-tight text-5xl sm:text-7xl md:text-8xl text-white leading-[0.9] mb-8">
-          What we do.
+          What can we create for you?
         </h1>
-        <p className="service-reveal font-sans text-lg sm:text-xl text-gray-400 max-w-2xl mb-20 leading-relaxed">
-          We offer end-to-end creative and technology services — from initial strategy through to
-          launch and beyond. Every engagement is tailored to your unique goals.
+        <p className="service-reveal font-sans text-lg sm:text-xl text-gray-300 max-w-2xl mb-20 leading-relaxed">
+          The right solution starts with understanding the challenge. We offer creative, strategic and technical services designed to help you move forward with confidence.
         </p>
 
         {/* Services Grid */}
@@ -80,18 +79,17 @@ export default function ServicesPage({ onBack, onNavigateToContact, onSelectServ
         {/* Process Section */}
         <div className="mb-24">
           <h2 className="service-reveal font-display font-normal tracking-tight text-3xl sm:text-4xl text-white mb-12">How we work.</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
-              { step: '01', title: 'Understand the Problem', description: 'Uncover the real friction and define measurable success before building.' },
-              { step: '02', title: 'Define the Blueprint', description: 'Map out the product roadmap, technical architecture, and creative direction.' },
-              { step: '03', title: 'Bring It to Life', description: 'Design interactive prototypes and write clean, production-ready code in rapid cycles.' },
-              { step: '04', title: 'Test, Polish & Perfect', description: 'Stress-test usability, optimize performance, and fine-tune every interaction.' },
-              { step: '05', title: 'Launch & Scale Forward', description: 'Deploy seamlessly, hand over complete documentation, and scale with momentum.' },
+              { step: '01', title: 'Understand', description: 'We get to know your business, your goals and the people you want to reach, and establish what success should look like.' },
+              { step: '02', title: 'Plan', description: 'We define the direction, agree on priorities and develop a clear scope for the work.' },
+              { step: '03', title: 'Create', description: 'We bring the agreed solution to life, combining creative thinking with practical execution and iterative feedback.' },
+              { step: '04', title: 'Deliver', description: 'We review the finished work, prepare it for launch or handover and make sure the agreed deliverables are ready for use.' },
             ].map((item, i) => (
               <div key={i} className="service-reveal">
                 <span className="font-mono text-xs text-[#6ee05a] font-bold tracking-widest">{item.step}</span>
                 <h3 className="font-display font-normal tracking-tight text-xl text-white mt-2 mb-3">{item.title}</h3>
-                <p className="font-sans text-sm text-gray-400 leading-relaxed">{item.description}</p>
+                <p className="font-sans text-sm text-gray-300 leading-relaxed">{item.description}</p>
               </div>
             ))}
           </div>
@@ -99,15 +97,16 @@ export default function ServicesPage({ onBack, onNavigateToContact, onSelectServ
 
         {/* CTA */}
         <div className="service-reveal bg-[#0f0f11] border border-white/10 rounded-[2.5rem] p-8 sm:p-12 md:p-16 text-center">
-          <h2 className="font-display text-3xl sm:text-5xl text-white mb-6">Ready to start?</h2>
-          <p className="font-sans text-white/80 max-w-lg mx-auto mb-8">
-            Let's discuss your project and see how we can help bring your vision to life.
+          <p className="font-mono text-xs text-[#6ee05a] uppercase tracking-widest mb-4">Need more than one service?</p>
+          <h2 className="font-display text-3xl sm:text-5xl text-white mb-6">Let’s look at the bigger picture.</h2>
+          <p className="font-sans text-white/80 max-w-xl mx-auto mb-8 leading-relaxed">
+            Sometimes a project involves several connected needs. We can help you explore how the different elements fit together and develop a joined-up approach to your project.
           </p>
           <button
             onClick={onNavigateToContact}
             className="inline-flex items-center gap-3 lime-grad font-display font-semibold py-4 px-10 rounded-full hover:opacity-90 transition-all hover:scale-105 active:scale-95 shadow-lg"
           >
-            <span>Let's Make It Exist.</span>
+            <span>Discuss Your Project</span>
             <ArrowUpRight size={18} />
           </button>
         </div>
